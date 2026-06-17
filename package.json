@@ -37,7 +37,7 @@
     "@types/react-dom": "^18.3.7",
     "@vitejs/plugin-react": "^5.1.1",
     "aws-cdk": "^2.1112.0",
-    "aws-cdk-lib": "^2.237.1",
+    "aws-cdk-lib": "^2.260.0",
     "constructs": "^10.4.5",
     "esbuild": "^0.27.3",
     "eslint": "^9.39.1",
