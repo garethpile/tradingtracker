@@ -39,7 +39,7 @@
     "aws-cdk": "^2.1112.0",
     "aws-cdk-lib": "^2.237.1",
     "constructs": "^10.4.5",
-    "esbuild": "^0.27.3",
+    "esbuild": "^0.28.1",
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.24",
